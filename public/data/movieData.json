@@ -1,0 +1,208 @@
+[
+
+    {
+    
+    "_id": 1,
+    "titleImg": "../assets/movies/transformer-title.png",
+    "bgImg": "../assets/movies/bg-transformer.jpg",
+    "previewImg": "../assets/movies/transformer.jpg",
+    "video": "https://www.youtube.com/embed/TxPNrwbuxN0",
+    "title": "Transformer",
+    "year": "2023",
+    "date": "18th September",
+    "ageLimit": "15+",
+    "length": "2h 07min",
+    "category": "Adventure",
+    "type": "coming",
+    "description": "lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi commodo felis tempor ague tristique,eget dignissim sapien ornare. Nullamm vel hendrerit metus, a interdum risus. Etiam commodo lorem arcu, a temus risus tempus sed. Proin ornare nec massa eget rhoncus. In rutrum aliquet dui, et placerat molestie id.", 
+    "active": true
+    },
+    {
+    
+    "_id": 2,
+    "titleImg": "../assets/movies/assassin-title.png",
+    "bgImg": "../assets/movies/bg-assassin.jpg",
+    "previewImg": "../assets/movies/assassin.jpg",
+    "video": "https://www.youtube.com/embed/TxPNrwbuxN0",
+    "title": "Assassin",
+    "year": "2023",
+    "date": "18th September",
+    "ageLimit": "15+",
+    "length": "2h 07min",
+    "category": "Action",
+    "type": "coming",
+    "description": "lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi commodo felis tempor ague tristique,eget dignissim sapien ornare. Nullamm vel hendrerit metus, a interdum risus. Etiam commodo lorem arcu, a temus risus tempus sed.",
+    "active": false
+    },
+    {
+    
+    "_id": 3,
+    "titleImg": "../assets/movies/ape-title.png",
+    "bgImg": "../assets/movies/bg-ape.jpg",
+    "previewImg": "../assets/movies/ape.jpg",
+    "video": "https://www.youtube.com/embed/TxPNrwbuxN0",
+    "title": "Ape",
+    "year": "2023",
+    "date": "18th September",
+    "ageLimit": "15+",
+    "length": "2h 07min",
+    "category": "Thriller",
+    "type": "coming",
+    "description": "lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi commodo felis tempor ague tristique,eget dignissim sapien ornare. Nullamm vel hendrerit metus, a interdum risus. Etiam commodo lorem arcu, a temus risus tempus sed.",
+    "active": false
+    },
+    {
+    
+    "_id": 4,
+    "titleImg": "../assets/movies/65-title.png",
+    "bgImg": "../assets/movies/bg-65.jpg",
+    "previewImg": "../assets/movies/65.jpg",
+    "video": "https://www.youtube.com/embed/TxPNrwbuxN0",
+    "title": "65",
+    "year": "2023",
+    "date": "18th September",
+    "ageLimit": "15+",
+    "length": "2h 07min",
+    "category": "Romance",
+    "type": "coming",
+    "description": "lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi commodo felis tempor ague tristique,eget dignissim sapien ornare. Nullamm vel hendrerit metus, a interdum risus. Etiam commodo lorem arcu, a temus risus tempus sed.",
+    "active": false
+    },
+    {
+    
+    "_id": 5,
+    "titleImg": "../assets/movies/beautiful-disaster-title.png",
+    "bgImg": "../assets/movies/bg-beautiful-disaster.jpg",
+    "previewImg": "../assets/movies/beautiful-disaster.jpg",
+    "video": "https://www.youtube.com/embed/TxPNrwbuxN0",
+    "title": "Beautiful Disaster",
+    "year": "2023",
+    "date": "18th September",
+    "ageLimit": "15+",
+    "length": "2h 07min",
+    "category": "Romance",
+    "type": "coming",
+    "description": "lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi commodo felis tempor ague tristique,eget dignissim sapien ornare. Nullamm vel hendrerit metus, a interdum risus. Etiam commodo lorem arcu, a temus risus tempus sed.",
+    "active": false
+    },
+    {
+    
+    "_id": 6,
+    "titleImg": "../assets/movies/fast-x-title.png",
+    "bgImg": "../assets/movies/bg-fast-x.jpg",
+    "previewImg": "../assets/movies/fast-x.jpg",
+    "video": "https://www.youtube.com/embed/TxPNrwbuxN0",
+    "title": "Fast X",
+    "year": "2023",
+    "date": "18th September",
+    "ageLimit": "15+",
+    "length": "2h 07min",
+    "category": "Thriller",
+    "type": "coming",
+    "description": "lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi commodo felis tempor ague tristique,eget dignissim sapien ornare. Nullamm vel hendrerit metus, a interdum risus. Etiam commodo lorem arcu, a temus risus tempus sed.",
+    "active": false
+    },
+    {
+    
+    "_id": 7,
+    "titleImg": "../assets/movies/jailer-title.png",
+    "bgImg": "../assets/movies/bg-jailer.jpg",
+    "previewImg": "../assets/movies/jailer.jpg",
+    "video": "https://www.youtube.com/embed/TxPNrwbuxN0",
+    "title": "Jailer",
+    "year": "2023",
+    "date": "18th September",
+    "ageLimit": "15+",
+    "length": "2h 07min",
+    "category": "Adventure",
+    "type": "coming",
+    "description": "lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi commodo felis tempor ague tristique,eget dignissim sapien ornare. Nullamm vel hendrerit metus, a interdum risus. Etiam commodo lorem arcu, a temus risus tempus sed.",
+    "active": false
+    },
+    {
+    
+    "_id": 8,
+    "titleImg": "../assets/movies/little-mermaid-title.png",
+    "bgImg": "../assets/movies/bg-little-mermaid.jpg",
+    "previewImg": "../assets/movies/little-mermaid.jpg",
+    "video": "https://www.youtube.com/embed/TxPNrwbuxN0",
+    "title": "Little Mermaid",
+    "year": "2023",
+    "date": "18th September",
+    "ageLimit": "15+",
+    "length": "2h 07min",
+    "category": "Romance",
+    "type": "coming",
+    "description": "lorem ipsum",
+    "active": false
+    },
+    {
+    
+    "_id": 9,
+    "titleImg": "../assets/movies/meg-2-title.png",
+    "bgImg": "../assets/movies/bg-meg-2.jpg",
+    "previewImg": "../assets/movies/meg-2.jpg",
+    "video": "https://www.youtube.com/embed/TxPNrwbuxN0",
+    "title": "Meg 2",
+    "year": "2023",
+    "date": "18th September",
+    "ageLimit": "15+",
+    "length": "2h 07min",
+    "category": "Horror",
+    "type": "coming",
+    "description": "lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi commodo felis tempor ague tristique,eget dignissim sapien ornare. Nullamm vel hendrerit metus, a interdum risus. Etiam commodo lorem arcu, a temus risus tempus sed.",
+    "active": false
+    },
+    {
+    
+    "_id": 10,
+    "titleImg": "../assets/movies/the-tank-title.png",
+    "bgImg": "../assets/movies/bg-the-tank.jpg",
+    "previewImg": "../assets/movies/the-tank.jpg",
+    "video": "https://www.youtube.com/embed/TxPNrwbuxN0",
+    "title": "The Tank",
+    "year": "2023",
+    "date": "18th September",
+    "ageLimit": "15+",
+    "length": "2h 07min",
+    "category": "Adventure",
+    "type": "coming",
+    "description": "lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi commodo felis tempor ague tristique,eget dignissim sapien ornare. Nullamm vel hendrerit metus, a interdum risus. Etiam commodo lorem arcu, a temus risus tempus sed.",
+    "active": false
+    },
+    {
+    
+    "_id": 11,
+    "titleImg": "../assets/movies/the-covenant-title.png",
+    "bgImg": "../assets/movies/bg-the-covenant.jpg",
+    "previewImg": "../assets/movies/the-covenant.jpg",
+    "video": "https://www.youtube.com/embed/TxPNrwbuxN0",
+    "title": "The Covenant",
+    "year": "2023",
+    "date": "18th September",
+    "ageLimit": "15+",
+    "length": "2h 07min",
+    "category": "Thriller",
+    "type": "coming",
+    "description": "lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi commodo felis tempor ague tristique,eget dignissim sapien ornare. Nullamm vel hendrerit metus, a interdum risus. Etiam commodo lorem arcu, a temus risus tempus sed.",
+    "active": false
+    },
+    {
+    
+    "_id": 12,
+    "titleImg": "../assets/movies/heart-of-stone-title.png",
+    "bgImg": "../assets/movies/bg-heart-of-stone.jpg",
+    "previewImg": "../assets/movies/heart-of-stone.jpg",
+    "video": "https://www.youtube.com/embed/TxPNrwbuxN0",
+    "title": "Heart of Stone",
+    "year": "2023",
+    "date": "18th September",
+    "ageLimit": "15+",
+    "length": "2h 07min",
+    "category": "Adventure",
+    "type": "coming",
+    "description": "lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi commodo felis tempor ague tristique,eget dignissim sapien ornare. Nullamm vel hendrerit metus, a interdum risus. Etiam commodo lorem arcu, a temus risus tempus sed.",
+    "active": false
+    }
+   
+]
